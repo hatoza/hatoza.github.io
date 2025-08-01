@@ -1,0 +1,1 @@
+# hatoza.github.io
